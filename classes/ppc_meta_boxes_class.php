@@ -17,8 +17,7 @@ class PPC_meta_boxes {
      */
     static function meta_box_pro_features() {
         $pro_features = array(
-            __( 'Google Analytics' , 'post-pay-counter') => __( 'use your account on the world-leading website visits tracking system to pay writers per visit.' , 'post-pay-counter' ),
-            __( 'Google Adsense' , 'post-pay-counter') => __( 'share a percentage of your ads revenues with writers, depending on how much their posts earn.' , 'post-pay-counter' ),
+            __( 'Matomo/Plausible integration' , 'post-pay-counter') => __( 'use your account on leading visits tracking systems to pay writers per visit.' , 'post-pay-counter' ),
 			__( 'PayPal', 'post-pay-counter') => __( 'pay your writers with PayPal directly through your blog.' , 'post-pay-counter' ),
             __( 'Mark as paid' , 'post-pay-counter') => __( 'keep track of your writers\' past payments by marking posts as paid and reviewing payments from a detailed history. Let the plugin keep track of how much each writer should be paid basing on past payments.' , 'post-pay-counter' ),
             __( 'Csv export', 'post-pay-counter') => __( 'download stats for offline consulting or storing.' , 'post-pay-counter' ),

@@ -210,8 +210,8 @@ class PPC_welcome {
 				<div class="feature-section">
 					<img src="<?php echo $ppc_global_settings['folder_path'].'style/images/screenshots/pro_stats.png'; ?>" class="ppc-welcome-screenshots"/>
 
-					<h4><?php _e( 'Analytics and Adsense integration', 'post-pay-counter' );?></h4>
-					<p><?php printf( __( 'Use your account on the world-leading website visits tracking system to pay writers basing on reliable visits data, and/or share Adsense revenues with your writers. Use pageviews or unique pageviews as you like and stop the counting after a certain number of days. %1$sLearn more >>%2$s' ), '<a href="https://postpaycounter.com/ppcp-set-up-analytics/" title="Google Analytics tutorial">', '</a>' );?></p>
+					<h4><?php _e( 'Matomo/Plausible integration', 'post-pay-counter' );?></h4>
+					<p><?php _e( 'use your account on leading visits tracking systems to pay writers per visit.' );?></p>
 
                     <h4><?php _e( 'Mark as paid and pay with Paypal', 'post-pay-counter' );?></h4>
 					<p><?php printf( __( 'Pay your writers directly from the stats page with PayPal, or mark them as paid and use your own external payment method. %1$sLearn more >>%2$s' ), '<a href="https://postpaycounter.com/how-to-mark-posts-as-paid-and-pay-with-paypal/" title="Mark as paid tutorial">', '</a>' );?></p>
