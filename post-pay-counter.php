@@ -58,6 +58,8 @@ define( 'PPC_DEBUG_LOG', true );
 
 class post_pay_counter {
     public static $options_page_settings;
+    private $author;
+    private $stats;
 
     function __construct() {
         global $ppc_global_settings;
