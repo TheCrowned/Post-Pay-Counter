@@ -256,7 +256,10 @@ class PPC_install_functions {
 		$dismissed = array(
 			"ppcp_publisher_bonus_available",
 			"ppcp_facebook_available",
-			"ppcp_stopwords_available"
+			"ppcp_stopwords_available",
+			"ppcp_author_payment_bonus_available",
+			"ppcp_buddypress_available",
+			"ppcp_request_payment_available"
 		);
 		if( ! get_option( "ppc_dismissed_notifications" ) )
 			add_option( "ppc_dismissed_notifications", $dismissed, '', 'no' );
