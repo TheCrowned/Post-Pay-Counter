@@ -507,7 +507,7 @@ class PPC_meta_boxes {
                 else
                     echo '<span style="float: right; width: 50%;">';
 
-                echo '<a href="'.admin_url( $ppc_global_settings['options_menu_link'].'&amp;userid='.$single->ID ).'" title="'.__( 'View and edit special settings for user' , 'post-pay-counter').' \''.htmlspecialchars( $single->display_name ).'\'">'.$single->display_name.'</a>
+                echo '<a href="'.admin_url( $ppc_global_settings['options_menu_link'].'&amp;userid='.$single->ID ).'" title="'.__( 'View and edit special settings for user' , 'post-pay-counter').' \''.esc_html( $single->display_name ).'\'">'.esc_html( $single->display_name ).'</a>
                 </span>';
 
                 $n++;
@@ -541,7 +541,7 @@ class PPC_meta_boxes {
             else
                 echo '<span style="float: right; width: 50%;">';
 
-            echo '<a href="" title="'.$role_name.'" id="'.$role.'" class="ppc_personalize_roles">'.$role_name.'</a>';
+            echo '<a href="" title="'.esc_html( $role_name ).'" id="'.esc_html( $role ).'" class="ppc_personalize_roles">'.esc_html( $role_name ).'</a>';
             echo '</span>';
 
             $n++;

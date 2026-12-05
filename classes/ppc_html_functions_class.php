@@ -89,7 +89,7 @@ class PPC_HTML_functions {
 				if( isset( $ppc_global_settings['stats_role'] ) AND $key == $ppc_global_settings['stats_role'] )
 					$checked = 'selected="selected"';
 
-				echo '<option value="'.$key.'" '.$checked.'>'.$value.'</option>';
+				echo '<option value="'.esc_html( $key ).'" '.$checked.'>'.esc_html( $value ).'</option>';
 			}
 
 			echo '</select>';
@@ -105,7 +105,7 @@ class PPC_HTML_functions {
 				if( isset( $ppc_global_settings['stats_user'] ) AND $key == $ppc_global_settings['stats_user'] )
 					$checked = 'selected="selected"';
 
-				echo '<option value="'.$user->ID.'" '.$checked.' />'.$user->display_name.'</option>';
+				echo '<option value="'.$user->ID.'" '.$checked.' />'.esc_html( $user->display_name ).'</option>';
 			}
 
 			echo '</select>';

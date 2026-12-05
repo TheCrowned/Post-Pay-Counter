@@ -132,7 +132,7 @@ class PPC_ajax_functions {
 				if( $n % 3 == 0 )
 					$html .= '<tr>';
 
-				$html .= '<td><a href="'.admin_url( $ppc_global_settings['options_menu_link'].'&amp;userid='.$single->ID ).'" title="'.$single->display_name.'">'.$single->display_name.'</a></td>';
+				$html .= '<td><a href="'.admin_url( $ppc_global_settings['options_menu_link'].'&amp;userid='.$single->ID ).'" title="'.esc_html( $single->display_name ).'">'.esc_html( $single->display_name ).'</a></td>';
 
 				if( $n % 3 == 2 )
 					$html .= '</tr>';
@@ -208,7 +208,7 @@ class PPC_ajax_functions {
 		if( $users_to_show->get_total() != 0 ) {
 
 			foreach( $users_to_show->results as $single )
-				$html .= '<option value="'.$single->ID.'">'.$single->display_name.'</option>';
+				$html .= '<option value="'.$single->ID.'">'.esc_html( $single->display_name ).'</option>';
 
 		}
 
